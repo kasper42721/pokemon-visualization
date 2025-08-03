@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Dragons Are the Best Pokémon Type</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3-annotation/2.5.1/d3-annotation.min.js"></script>
+</head>
+<body>
+  <h1>Why Dragons Are the Best Pokémon Type</h1>
+
+  <!-- Mode Toggles -->
+  <div id="toggles">
+    <button class="mode-btn" data-mode="standard">
+      Standard
+      <span class="tooltip-icon" data-tooltip="Counts both Type 1 and Type 2 for each Pokémon">?</span>
+    </button>
+    <button class="mode-btn" data-mode="primary">
+      Primary Type
+      <span class="tooltip-icon" data-tooltip="Counts only Type 1 for each Pokémon">?</span>
+    </button>
+  </div>
+
+  <!-- Visualization Container -->
+  <div id="viz-container"></div>
+  <!-- Description Text -->
+  <div id="viz-description" class="viz-text"></div>
+  <!-- Tooltip -->
+  <div id="tooltip" style="
+    position:absolute; opacity:0; background:#fff; border:1px solid #ccc;
+    padding:5px; pointer-events:none; border-radius:3px; font-size:12px;">
+  </div>
+  <!-- Navigation -->
+  <div id="nav-buttons">
+    <button id="prev-btn">Previous</button>
+    <button id="next-btn">Next</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
